@@ -1,0 +1,9 @@
+highrise-bot-sdk
+aiohttp
+requests
+python-dotenv
+yt-dlp
+sseclient-py
+google-api-python-client
+google-auth
+google-auth-oauthlib

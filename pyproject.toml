@@ -1,0 +1,19 @@
+[project]
+name = "python-template"
+version = "0.1.0"
+description = ""
+authors = ["Your Name <you@example.com>"]
+requires-python = ">=3.11"
+dependencies = [
+    "aiohttp>=3.12.13",
+    "cookiestxt>=0.4",
+    "google-api-python-client>=2.181.0",
+    "google-auth>=2.40.3",
+    "google-auth-oauthlib>=1.2.2",
+    "highrise-bot-sdk>=24.1.0",
+    "python-dotenv>=1.1.1",
+    "requests>=2.32.5",
+    "sseclient>=0.0.27",
+    "sseclient-py>=1.8.0",
+    "yt-dlp>=2025.9.5",
+]
